@@ -50,7 +50,7 @@ dependencies:
   connectivity_for_web: ^0.4.0+1
   passcode_screen: ^2.0.0
   scratcher: ^2.1.0
-  carousel_slider: ^4.0.0
+  carousel_slider: ^5.1.2
   native_device_orientation: ^1.0.0
   share: ^2.0.4
   camera: ^0.8.1+4
